@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>project-1-readme.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<style>
+/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
+	font-size: var(--vscode-markdown-font-size, 14px);
+	padding: 0 26px;
+	line-height: var(--vscode-markdown-line-height, 22px);
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-light.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left-width: 5px;
+	border-left-style: solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 1em;
+	line-height: 1.357em;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+pre code {
+	color: var(--vscode-editor-foreground);
+	tab-size: 4;
+}
+
+/** Theming */
+
+.vscode-light pre {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+</style>
+
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
+	padding: 0 12px;
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+code {
+	font-size: 14px;
+	line-height: 19px;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
+          ? 'dark'
+          : 'default'
+    });
+  </script>
+<h1 id="title-java-application-deployment-with-reverse-proxy-on-aws">Title: Java Application Deployment with Reverse Proxy on AWS</h1>
+<p>This project is about running a Java Student Registration website on AWS.</p>
+<p>The website runs on Apache Tomcat, which handles all the backend work (like processing user data). In front of it, Nginx is used as a reverse proxy. It receives requests from users and sends them to the application, making the system more secure and faster.</p>
+<p>All student data is stored in a MySQL database using Amazon RDS, which safely manages the database on AWS.</p>
+<h2 id="project-structure">Project Structure</h2>
+<pre><code> Client Browser 
+    |
+Reverse Proxy (Nginx/Apache) on Public EC2-port 80
+    |
+Java Application Servers (Tomcat) Private EC2-port 8080
+    |
+RDS (Mysql)
+</code></pre>
+<p><img src="Copilot_20260324_142333.png" alt="Instance"></p>
+<h2 id="aws-tools-and-services-used">AWS Tools and Services Used</h2>
+<ul>
+<li>Amazon EC2 (2 instances)</li>
+</ul>
+<p>Used to run two servers – one for the backend application (Apache Tomcat) and one for the proxy server (Nginx).</p>
+<ul>
+<li>Amazon RDS</li>
+</ul>
+<p>Used to store student data in a MySQL database without managing the database manually.</p>
+<ul>
+<li>Apache Tomcat</li>
+</ul>
+<p>Runs the Java application and handles user requests on port 8080.</p>
+<ul>
+<li>Nginx</li>
+</ul>
+<p>Accepts user requests and forwards them to the backend server securely.</p>
+<ul>
+<li>AWS Security Groups</li>
+</ul>
+<p>Control which traffic is allowed between servers and from users, helping to secure the system.</p>
+<h3 id="security-groups-setup">Security groups Setup</h3>
+<table>
+<thead>
+<tr>
+<th>Security Group</th>
+<th>Attached To</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>proxy-sg</strong></td>
+<td>Proxy EC2</td>
+<td>Allow <strong>port 80</strong> from <strong>0.0.0.0/0</strong> (public access)</td>
+</tr>
+<tr>
+<td><strong>backend-sg</strong></td>
+<td>Backend EC2</td>
+<td>Allow <strong>port 8080</strong> only from <strong>sg_proxy</strong></td>
+</tr>
+<tr>
+<td><strong>rds-sg</strong></td>
+<td>RDS Instance</td>
+<td>Allow <strong>port 3306</strong> only from <strong>sg_backend</strong></td>
+</tr>
+</tbody>
+</table>
+<p><img src="sg.png" alt="Instance"></p>
+<h2 id="deployment-setup">Deployment Setup</h2>
+<h3 id="1-ec2-instances">1. EC2 Instances</h3>
+<p>Two virtual machines were set up using Amazon EC2 on AWS to support the application.</p>
+<ul>
+<li>
+<p>backend-server: The backend-server instance is used to run the application on Apache Tomcat. It handles all backend processing and is kept private, meaning it can only be accessed internally on port 8080 for better security.</p>
+</li>
+<li>
+<p>proxy-server: The proxy-server instance runs Nginx, which is open to the public on port 80. It receives requests from users and forwards them to the backend server.</p>
+</li>
+</ul>
+<p><img src="ss/Screenshot 2026-03-19 151633.png" alt="Instance"></p>
+<h3 id="deploying-application-on-tomcat">Deploying Application on Tomcat</h3>
+<p>The Java Student Registration application was deployed on the backend Amazon EC2 instance by placing the student.war file in the Tomcat webapps folder. The server was started, and the application ran on port 8080.</p>
+<p>The application access internally:</p>
+<pre><code>http://&lt;backend-private-ip&gt;:8080/student
+</code></pre>
+<p>The application is made publicly accessible through the Nginx, which forwards user requests to the backend server at:</p>
+<pre><code>http://54.85.65.138/student
+</code></pre>
+<p><img src="ss/Screenshot 2026-03-19 154833.png" alt="Instance"></p>
+<h3 id="2-rds-instance">2. RDS Instance</h3>
+<p>The studentdb database was created using Amazon RDS and successfully connected to the backend Amazon EC2 instance. This connection enables the application to safely store and retrieve student information from the database.</p>
+<pre><code>Current State: Available | Database Engine: MySQL | Location: us-east-1
+</code></pre>
+<p><img src="ss/Screenshot 2026-03-19 151653.png" alt="Instance"></p>
+<h3 id="mysql-database-setup-on-amazon-rds">MySQL Database Setup on Amazon RDS</h3>
+<p>An Amazon RDS MySQL database named student-db was created and connected to the backend Amazon EC2 instance.</p>
+<p>The database and tables were created from the EC2 server using the MySQL command line, which helped confirm that the connection between the EC2 instance and the database is working properly.</p>
+<pre><code>CREATE DATABASE studentapp;
+USE studentapp;
+
+CREATE TABLE student (
+id            INT AUTO_INCREMENT PRIMARY KEY,
+name          VARCHAR(100),
+address       VARCHAR(200),
+age           INT,
+qualification VARCHAR(50),
+percentage    INT,
+year_passed   INT
+);
+</code></pre>
+<h3 id="nginx-reverse-proxy-setup">Nginx Reverse Proxy Setup</h3>
+<p>Nginx installed on the proxy Amazon EC2 instance is set up to redirect all /student/ requests to the backend Apache Tomcat server.</p>
+<p>The application can be accessed only through the proxy server’s public IP, while the backend server running on port 8080 is not exposed to external users.</p>
+<pre><code>server {
+ listen 80;
+ location /student/ {
+    proxy_pass http://&lt;backend-private-ip&gt;:8080/student/;
+    }
+}
+</code></pre>
+<h3 id="record-saved-successfully">Record Saved Successfully</h3>
+<p>The student registration information entered through the application form is successfully stored in the Amazon RDS MySQL database.</p>
+<p>To confirm that the data was saved correctly, a query was executed using the MySQL command line (SELECT * FROM student;) from the backend Amazon EC2 instance. The result showed that student record were inserted properly into the database, verifying that the data storage process is working as expected.</p>
+<p><img src="ss/desc stu.png" alt="Instance"></p>
+<p><img src="ss/Screenshot 2026-03-19 154913.png" alt="Instance"></p>
+<h3 id="application-traffic-flow">Application Traffic Flow</h3>
+<pre><code> Client Request (User Browser)
+           ↓
+The request is sent to the public IP of the proxy server running Nginx on Amazon EC2 (Port 80)
+           ↓
+Nginx acts as a reverse proxy and forwards the request to the backend server
+           ↓
+Backend Amazon EC2 instance running Apache Tomcat (Port 8080 – Private) processes the request
+           ↓
+The application interacts with the database hosted on Amazon RDS MySQL (Port 3306 – Secured and Isolated)
+</code></pre>
+<h3 id="challenges-faced-during-the-project">Challenges Faced During the Project</h3>
+<ol>
+<li>Instance Connectivity Issues</li>
+</ol>
+<p>Establishing a secure connection between Amazon EC2 instances and Amazon RDS was challenging due to security group and network configuration errors.</p>
+<ol start="2">
+<li>Database Connection Errors</li>
+</ol>
+<p>Initially, the Java application failed to connect to the MySQL database because of incorrect endpoint, username, or port configuration.</p>
+<ol start="3">
+<li>Nginx Reverse Proxy Configuration</li>
+</ol>
+<p>Setting up Nginx correctly to forward requests to the backend server required proper configuration of proxy rules and paths.</p>
+<ol start="4">
+<li>Port and Security Restrictions</li>
+</ol>
+<p>Ensuring that port 8080 (backend) and port 3306 (database) were not publicly accessible while still allowing internal communication was a key challenge.</p>
+<h3 id="final-outcome">Final Outcome</h3>
+<p>The project Java Application Deployment with Reverse Proxy on AWS was successfully completed using Amazon Web Services. The application runs on Amazon EC2 with Apache Tomcat, while Nginx is used as a reverse proxy for secure access. The data is stored in Amazon RDS MySQL.</p>
+<p>Overall, the system works properly, ensures security, and successfully handles user requests from frontend to database.</p>
+
+</body>
+</html>
